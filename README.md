@@ -1,11 +1,18 @@
 # Shopper Customer Groups
 
+![The customer groups list in the Shopper admin: Wholesale, VIP and Retail, each with its customer count](art/cover.webp)
+
+<div align="center">
+
+[![Tests](https://github.com/shopperlabs/customer-groups/actions/workflows/tests.yml/badge.svg)](https://github.com/shopperlabs/customer-groups/actions/workflows/tests.yml)
 ![PHP Version](https://img.shields.io/badge/php-%5E8.3-777BB4?logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/laravel-12.x%20%7C%2013.x-FF2D20?logo=laravel&logoColor=white)
 ![Shopper](https://img.shields.io/badge/shopper-3.x-6366F1)
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/shopper/customer-groups)](https://packagist.org/packages/shopper/customer-groups)
 [![Total Downloads](https://img.shields.io/packagist/dt/shopper/customer-groups)](https://packagist.org/packages/shopper/customer-groups)
 ![License](https://img.shields.io/badge/license-MIT-blue)
+
+</div>
 
 Customer segmentation for [Shopper](https://shopperphp.com): group your customers and target
 promotions by group, directly from the admin panel.

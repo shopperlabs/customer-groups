@@ -75,7 +75,11 @@ class GroupDetail extends SlideOverComponent implements HasActions, HasSchemas, 
     {
         $this->authorize('customers.edit');
 
-        $this->group->customers()->syncWithoutDetaching($ids);
+        $userModel = config('auth.providers.users.model');
+
+        $this->group->customers()->syncWithoutDetaching(
+            $userModel::query()->scopes('customers')->whereKey($ids)->pluck('id')
+        );
 
         $this->dispatch('customer-groups.members.updated');
 

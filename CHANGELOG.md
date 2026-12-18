@@ -2,10 +2,23 @@
 
 All notable changes to `shopper/customer-groups` will be documented in this file.
 
+## v1.0.3 - 2026-12-18
+
+> Built for Shopper 3.0 (RC), PHP 8.3+, Laravel 12.x / 13.x.
+>
+### Fixed
+
+- Adding members to a group keeps only customers. The member picker only offered customers, but the Livewire call accepted any user id, so a staff account with `customers.edit` could add an administrator to a group and give them its prices.
+
+### Upgrading
+
+```bash
+composer update shopper/customer-groups shopper/framework -W
+```
 ## v1.0.2 - 2026-12-01
 
 > Built for Shopper 3.0 (RC), PHP 8.3+, Laravel 12.x / 13.x.
-
+>
 ### Changed
 
 - `filament/filament` is now required at `^5.12.1` (was `^5.8`). The previous constraint allowed Filament versions covered by 20 security advisories, among them a mounted action authorization bypass, stored XSS and private attachment exposure in the RichEditor, a multi-factor authentication bypass in multi-panel apps, and bundled Livewire requests mixing panel tenancy context.
@@ -33,9 +46,9 @@ Filament 5.12 requires Livewire 4.4.9 or later. Livewire asks to refresh pages a
 
 ## v1.0.0 - 2026-09-25
 
-> [!IMPORTANT]
-First release of Customer Groups, a free add-on for Shopper 3. Segment your customers into groups from the admin and reserve promotions for one or more of them.
-
+> \[!IMPORTANT\]
+> First release of Customer Groups, a free add-on for Shopper 3. Segment your customers into groups from the admin and reserve promotions for one or more of them.
+>
 ### Installation
 
 Shopper 3 is still a release candidate, so your application needs:
